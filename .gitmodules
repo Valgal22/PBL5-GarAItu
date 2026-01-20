@@ -1,0 +1,12 @@
+[submodule "Memorylens"]
+	path = Memorylens
+	url = https://github.com/Valgal22/GarAItu.git
+[submodule "Rest-GarAItu"]
+	path = Rest-GarAItu
+	url = https://github.com/Valgal22/Rest-GarAItu.git
+[submodule "TTS-GarAItu"]
+	path = TTS-GarAItu
+	url = https://github.com/Valgal22/TTS-GarAItu.git
+[submodule "proyecto_faces"]
+	path = proyecto_faces
+	url = https://github.com/Valgal22/Facial-Recognition-GarAItu.git
