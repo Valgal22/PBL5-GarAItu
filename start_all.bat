@@ -34,7 +34,7 @@ cd ..
 echo.
 echo Starting Memorylens Application...
 cd Memorylens
-start "Memorylens App" cmd /c "run.bat desktop"
+start "Memorylens App" cmd /c "run.bat"
 cd ..
 
 echo.
